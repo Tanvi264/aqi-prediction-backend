@@ -1,0 +1,27 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+fastapi = "*"
+uvicorn = {extras = ["standard"], version = "*"}
+motor = "*"
+requests = "*"
+scikit-learn = "*"
+pandas = "*"
+python-dotenv = "*"
+python-jose = {extras = ["cryptography"], version = "*"}
+bcrypt = "==3.2.0"
+pydantic = "*"
+passlib = {extras = ["bcrypt"], version = "==1.7.4"}
+httpx = "*"
+python-multipart = "*"
+
+[dev-packages]
+pytest = "*"
+black = "*"
+pylint = "*"
+
+[requires]
+python_version = "3.12"
